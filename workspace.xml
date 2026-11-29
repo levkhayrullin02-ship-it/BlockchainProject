@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="841365cd-f91a-49ed-bf38-3110448778cd" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000000495636" />
+      <entry key="MS500" value="1.0137731274672996" />
+      <entry key="S2" value="1.3425769525441422" />
+      <entry key="S5" value="1.6514832536651238" />
+      <entry key="S10" value="1.8071451255289372" />
+      <entry key="S30" value="1.9310733072204467" />
+      <entry key="S60" value="1.9649213995038388" />
+      <entry key="M2" value="1.9823041278055582" />
+      <entry key="M5" value="1.9928837150764735" />
+      <entry key="M10" value="1.9964355047249538" />
+      <entry key="M15" value="1.9976222558391883" />
+      <entry key="M30" value="1.9988104203697459" />
+      <entry key="H1" value="1.9994050331921218" />
+      <entry key="H2" value="1.999702472334705" />
+      <entry key="H4" value="1.9998512251003673" />
+      <entry key="D1" value="1.9999752026461735" />
+      <entry key="W1" value="1.9999964574832338" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.31643914849257015" />
+      <entry key="MS500" value="0.7951239774419958" />
+      <entry key="S2" value="1.1061411919234185" />
+      <entry key="S5" value="1.4601514968632479" />
+      <entry key="S10" value="1.6834706411512403" />
+      <entry key="S30" value="1.8819189851718052" />
+      <entry key="S60" value="1.9392254873770034" />
+      <entry key="M2" value="1.9691660087755598" />
+      <entry key="M5" value="1.9875574466123869" />
+      <entry key="M10" value="1.9937604167925727" />
+      <entry key="M15" value="1.9958361987847313" />
+      <entry key="M30" value="1.99791605710623" />
+      <entry key="H1" value="1.9989575174657466" />
+      <entry key="H2" value="1.999478630896495" />
+      <entry key="H4" value="1.9997392834810823" />
+      <entry key="D1" value="1.999956542806278" />
+      <entry key="W1" value="1.9999937917207107" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MdxlFC9zTZmurhD5k4hXJ5xxmz" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "last_opened_file_path": "C:/Users/Михаил/OneDrive/Рабочий стол/BlockchainProject",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="BlockchainProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="841365cd-f91a-49ed-bf38-3110448778cd" name="Changes" comment="" />
+      <created>1795694395392</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795694395392</updated>
+      <workItem from="1795694396733" duration="727000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

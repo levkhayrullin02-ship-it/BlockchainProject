@@ -1,0 +1,36 @@
+=== ЧАСТЬ 3: UTXO / DOUBLE SPENDING ===
+Первая транзакция: True
+Повторная трата: False
+Отклонена: Недействительная транзакция или выход уже потрачен
+Coinbase txid: 1849f5182d7b7541118d
+\n=== ЧАСТЬ 4: MERKLE ===
+Корректное доказательство: True
+Подмена транзакции: False
+Подмена корня: False
+\n=== ЧАСТЬ 5: POW ===
+Nonce: 561 время: 0.00312 PoW: True hash: 0029e6de0cef9a298480e386c1de168df3c86e80a572d2fe80349bb89dedfdfa
+Retarget (1000, ожидается 10с, фактически 20с): 500
+Статистика: {'difficulty': 1000, 'mean_seconds': 0.00507693, 'variance': 3.549e-05, 'min_seconds': 0.00032, 'max_seconds': 0.031888, 'mean_hashes': 1269.23333333}
+Статистика: {'difficulty': 10000, 'mean_seconds': 0.0313608, 'variance': 0.00067587, 'min_seconds': 0.001004, 'max_seconds': 0.104272, 'mean_hashes': 7840.2}
+Статистика: {'difficulty': 100000, 'mean_seconds': 0.42979827, 'variance': 0.13678066, 'min_seconds': 0.013468, 'max_seconds': 1.74412, 'mean_hashes': 107449.56666667}
+\n=== ЧАСТЬ 6: P2P / FORKS ===
+Сеть: {'fork_events': 80, 'chain_heights': [20, 20, 20, 20], 'mempool_sizes': [0, 0, 0, 0]}
+Форки: {'block_interval': 10, 'delay': 1, 'fork_rate': 0.096}
+Форки: {'block_interval': 10, 'delay': 3, 'fork_rate': 0.259}
+Форки: {'block_interval': 10, 'delay': 6, 'fork_rate': 0.464}
+Форки: {'block_interval': 5, 'delay': 5, 'fork_rate': 0.631}
+Форки: {'block_interval': 3, 'delay': 6, 'fork_rate': 0.863}
+Форки: {'block_interval': 2, 'delay': 8, 'fork_rate': 0.978}
+\n=== ЧАСТЬ 7: ATTACK 51% ===
+{'q': 0.55, 'trials': 1000, 'successes': 811, 'success_rate': 0.811, 'mean_rounds_to_resolution': 11.325, 'removed_recipient_transactions': 811}
+\nДемонстрация завершена.
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

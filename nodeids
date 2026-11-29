@@ -1,0 +1,8 @@
+[
+  "tests/test_block.py::test_block_pow",
+  "tests/test_crypto.py::test_json_canonical",
+  "tests/test_crypto.py::test_signatures",
+  "tests/test_forks.py::test_fork_experiment",
+  "tests/test_merkle.py::test_proof_cases",
+  "tests/test_utxo.py::test_double_spend"
+]
